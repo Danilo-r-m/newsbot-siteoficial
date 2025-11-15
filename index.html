@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Início — NewsBot</title>
+<meta name="description" content="NewsBot — bot de notícias e alertas para Discord.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+<div class="container">
+  <header class="header fade" role="banner">
+    <div class="brand">
+      <img src="logo.png" alt="NewsBot" class="logo">
+      <div class="title"><h1>NewsBot</h1><p class="kv">Bot de notícias e alertas • by Danilo Rodrigues Magalhães</p></div>
+    </div>
+    <div>
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+      <nav id="nav" class="nav" style="display:flex" role="navigation" aria-label="Main navigation">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="comandos.html">Comandos</a>
+        <a href="docs.html">Docs</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contato.html">Contato</a>
+        <a class="btn ghost" onclick="toggleTheme()">🌓 Tema</a>
+        <select onchange="setLang(this.value)" aria-label="Idioma">
+          <option value="pt">PT</option>
+          <option value="en">EN</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+  
+<section class="hero card fade">
+  <div data-lang="pt,en">
+    <h2 data-lang="pt">Bem-vindo ao NewsBot</h2>
+    <h2 data-lang="en">Welcome to NewsBot</h2>
+    <p data-lang="pt">Centralize notícias, configure alertas e mantenha sua comunidade informada 24/7.</p>
+    <p data-lang="en">Centralize news, schedule alerts and keep your community informed 24/7.</p>
+    <div style="margin-top:14px">
+      <a href="comandos.html" class="btn">Ver comandos</a>
+      <a href="docs.html" class="btn ghost" style="margin-left:8px">Docs</a>
+    </div>
+  </div>
+</section>
+
+<div class="grid">
+  <section class="card fade">
+    <h3 data-lang="pt">Recursos Principais</h3>
+    <h3 data-lang="en">Key Features</h3>
+    <div class="features">
+      <div class="feature"><strong>Feeds RSS</strong><div class="kv">Integrar várias fontes de notícias</div></div>
+      <div class="feature"><strong>Alertas</strong><div class="kv">Agende por cron ou horário</div></div>
+      <div class="feature"><strong>Integrações</strong><div class="kv">Webhooks, APIs e OAuth2 (em breve)</div></div>
+    </div>
+  </section>
+
+  <aside class="card fade">
+    <h4 data-lang="pt">Links Rápidos</h4>
+    <h4 data-lang="en">Quick Links</h4>
+    <p><a href="index.html">Início</a> • <a href="comandos.html">Comandos</a></p>
+    <p class="kv">Convite do bot e suporte: atualize com seus links</p>
+  </aside>
+</div>
+
+  <footer class="footer fade" role="contentinfo">
+    <div class="col">
+      <strong>NewsBot</strong><div class="kv">Automated news for Discord</div>
+    </div>
+    <div class="col" style="text-align:right">© 2025 • Danilo Rodrigues Magalhães<br><a href="mailto:danilo-r-m@hotmail.com">danilo-r-m@hotmail.com</a></div>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

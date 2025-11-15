@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contato — NewsBot</title>
+<meta name="description" content="NewsBot — bot de notícias e alertas para Discord.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+<div class="container">
+  <header class="header fade" role="banner">
+    <div class="brand">
+      <img src="logo.png" alt="NewsBot" class="logo">
+      <div class="title"><h1>NewsBot</h1><p class="kv">Bot de notícias e alertas • by Danilo Rodrigues Magalhães</p></div>
+    </div>
+    <div>
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+      <nav id="nav" class="nav" style="display:flex" role="navigation" aria-label="Main navigation">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="comandos.html">Comandos</a>
+        <a href="docs.html">Docs</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contato.html">Contato</a>
+        <a class="btn ghost" onclick="toggleTheme()">🌓 Tema</a>
+        <select onchange="setLang(this.value)" aria-label="Idioma">
+          <option value="pt">PT</option>
+          <option value="en">EN</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+  
+<section class="card fade">
+  <h3>Contato / Suporte</h3>
+  <p>Email: <a href="mailto:danilo-r-m@hotmail.com">danilo-r-m@hotmail.com</a></p>
+  <p>Discord: <strong>blackangell</strong></p>
+  <h4>Serviços</h4>
+  <ul>
+    <li>Instalação e configuração</li>
+    <li>Integração com APIs de notícias</li>
+    <li>Desenvolvimento personalizado</li>
+  </ul>
+</section>
+
+  <footer class="footer fade" role="contentinfo">
+    <div class="col">
+      <strong>NewsBot</strong><div class="kv">Automated news for Discord</div>
+    </div>
+    <div class="col" style="text-align:right">© 2025 • Danilo Rodrigues Magalhães<br><a href="mailto:danilo-r-m@hotmail.com">danilo-r-m@hotmail.com</a></div>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

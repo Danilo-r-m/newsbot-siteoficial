@@ -1,0 +1,84 @@
+/* style.css - Professional NewsBot theme (dark/light), animations, responsive, SaaS-like */
+:root{
+  --accent: #4ea1ff;
+  --accent-2: #7c5cff;
+  --bg-dark: #0b0f14;
+  --card-dark: #0f1318;
+  --text-dark: #e8eef8;
+  --muted-dark: #91a0b3;
+  --bg-light: #f7fbff;
+  --card-light: #ffffff;
+  --text-light: #07122a;
+  --muted-light: #586170;
+  --radius: 12px;
+  --glass: rgba(255,255,255,0.03);
+  --shadow-lg: 0 12px 36px rgba(2,6,23,0.45);
+  --shadow-sm: 0 6px 18px rgba(2,6,23,0.2);
+}
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--text-dark);background:var(--bg-dark);transition:background .25s,color .25s}
+body.light{background:var(--bg-light);color:var(--text-light)}
+
+/* Container */
+.container{max-width:1200px;margin:28px auto;padding:20px}
+
+/* Header / Nav */
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px;border-radius:10px;background:transparent}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:64px;height:64px;border-radius:10px;object-fit:cover;box-shadow:var(--shadow-sm)}
+.title{line-height:1}
+.title h1{font-size:20px;margin:0}
+.title p{margin:0;font-size:13px;color:var(--muted-dark)}
+
+/* Nav */
+.nav{display:flex;gap:10px;align-items:center}
+.nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:inherit;font-weight:600;opacity:.95}
+.nav a:hover{background:linear-gradient(90deg,rgba(78,161,255,0.06),rgba(124,92,255,0.04))}
+
+/* Buttons */
+.btn{background:var(--accent);border:none;padding:10px 14px;border-radius:10px;color:#042034;font-weight:700;cursor:pointer;box-shadow:var(--shadow-sm)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:inherit}
+
+/* Responsive menu */
+.menu-btn{display:none;background:transparent;border:0;font-size:22px;cursor:pointer}
+@media(max-width:820px){.nav{display:none;position:absolute;top:84px;right:20px;flex-direction:column;background:var(--card-dark);padding:12px;border-radius:10px;box-shadow:var(--shadow-lg)}.menu-btn{display:inline-block}}
+
+/* Hero */
+.hero{padding:40px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);box-shadow:var(--shadow-lg);margin-bottom:18px}
+.hero h2{margin-bottom:8px;font-size:28px}
+.hero p{color:var(--muted-dark)}
+
+/* Cards and grids */
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card-dark);padding:20px;border-radius:12px;box-shadow:var(--shadow-sm);border:1px solid rgba(255,255,255,0.02)}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+.feature{padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent)}
+
+/* Commands styling */
+.commands pre{background:rgba(0,0,0,0.5);padding:14px;border-radius:10px;overflow:auto;color:#eaf6ff}
+
+/* Footer */
+.footer{margin-top:28px;padding:24px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted-dark);font-size:14px}
+.footer .col{flex:1}
+
+/* Light theme overrides */
+body.light .card, body.light .nav, body.light .hero, body.light .footer{background:var(--card-light);box-shadow:0 8px 20px rgba(16,24,40,0.04);border:1px solid rgba(12,18,24,0.04)}
+body.light .title p, body.light .muted, body.light .kv, body.light .footer{color:var(--muted-light)}
+body.light .commands pre{background:#f1f7ff;color:var(--text-light)}
+
+/* Animations */
+.fade{opacity:0;transform:translateY(8px);animation:fadeIn .6s forwards}
+@keyframes fadeIn{to{opacity:1;transform:none}}
+
+/* Small helpers */
+.kv{color:var(--muted-dark);font-size:14px}
+.search{width:100%;max-width:420px;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);margin-bottom:12px}
+
+/* Accessibility focus */
+a:focus, button:focus{outline:3px solid rgba(78,161,255,0.12);outline-offset:3px}
